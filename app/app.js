@@ -5,6 +5,19 @@ import { typography, saveCard } from "./export.js";
 initTerminal();
 
 const $ = (selector) => document.querySelector(selector);
+const consolePanel = $(".console");
+function syncConsoleHeight() {
+  document.documentElement.style.setProperty(
+    "--console-height",
+    `${Math.ceil(consolePanel.getBoundingClientRect().height)}px`,
+  );
+}
+if ("ResizeObserver" in window)
+  new ResizeObserver(syncConsoleHeight).observe(consolePanel);
+window.addEventListener("resize", syncConsoleHeight);
+document.fonts.ready.then(syncConsoleHeight);
+syncConsoleHeight();
+
 const num = (n) => Number(n || 0).toLocaleString("ru-RU");
 const pct = (n) =>
   `${Number(n || 0).toLocaleString("ru-RU", { maximumFractionDigits: 1 })}%`;
