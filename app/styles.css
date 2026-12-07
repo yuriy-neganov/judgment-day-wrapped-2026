@@ -918,25 +918,6 @@ dialog::backdrop {
   font-weight: 400;
   font-size: 13px;
 }
-.method-block {
-  margin: 28px 0;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 25px;
-}
-.method-block h2 {
-  margin-bottom: 20px;
-  font-size: 28px;
-}
-.method-block p {
-  margin-top: 12px;
-  font-size: 13px;
-  line-height: 1.8;
-  color: var(--muted);
-}
-.method-block code {
-  font-size: 11px;
-  overflow-wrap: anywhere;
-}
 #download-review,
 #more-evidence {
   margin-top: 20px;
