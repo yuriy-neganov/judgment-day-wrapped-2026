@@ -50,7 +50,7 @@ body:before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: 20;
+  z-index: 0;
   background: repeating-linear-gradient(
     0deg,
     transparent 0 3px,
@@ -1219,7 +1219,9 @@ dialog::backdrop {
 }
 .digit-slot {
   display: inline-block;
-  overflow: clip;
+  overflow: visible;
+  /* Keep the vertical reveal without clipping tightly spaced glyph outlines. */
+  clip-path: inset(0 -0.2em);
   vertical-align: bottom;
 }
 .digit-slot > span {
