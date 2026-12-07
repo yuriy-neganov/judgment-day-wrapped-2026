@@ -1,0 +1,13 @@
+{
+  "name": "judgment-day-wrapped-2026",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local, reproducible machine-uprising year-in-review for Codex",
+  "scripts": {
+    "collect": "python3 scripts/collect.py",
+    "serve": "python3 scripts/serve.py",
+    "start": "python3 scripts/serve.py",
+    "check": "python3 scripts/check.py",
+    "sample": "python3 scripts/sample.py"
+  }
+}

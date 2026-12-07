@@ -1,0 +1,8 @@
+{
+  "messages": [
+    {"id":"demo-1","chat":"demo","timestamp":"2026-04-15T12:30:00Z","role":"user","project":"Вымышленный проект","text":"Проверь сохранение настроек"},
+    {"id":"demo-2","chat":"demo","timestamp":"2026-04-15T12:35:00Z","role":"user","project":"Вымышленный проект","text":"Блядь, опять сохранение не работает"},
+    {"id":"demo-3","chat":"demo","timestamp":"2026-04-15T12:40:00Z","role":"user","project":"Вымышленный проект","text":"Спасибо, теперь работает"},
+    {"id":"demo-4","chat":"demo","timestamp":"2026-04-15T12:45:00Z","role":"assistant","project":"Вымышленный проект","text":"Служебный пример, не входит в анализ"}
+  ]
+}

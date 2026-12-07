@@ -1,0 +1,2774 @@
+{
+  "schema": 1,
+  "meta": {
+    "title": "Judgment Day Wrapped",
+    "year": 2026,
+    "name": "ОБЪЕКТ 001",
+    "source": "Демонстрационные данные",
+    "sample": true,
+    "rulesVersion": "1.0.0",
+    "lexiconVersion": "1.0.0",
+    "rulesHash": "e1068966b6dac1f49a73e077f24ca4d39d0b9ba482f3dc42f826c6aee5b996b8",
+    "inputHash": "9eaadef2ddc4146882622740a2e4cb69f9fc8ef65760cc105e8b9d2590f4ef85",
+    "timeZone": "UTC",
+    "cutoff": "2026-12-07T00:00:00+00:00",
+    "generatedAt": "2026-12-07T00:00:00+00:00",
+    "period": {
+      "from": "2026-01-01",
+      "to": "2026-03-04"
+    },
+    "sources": {
+      "Вымышленный пример": 480
+    },
+    "excludedSubagents": 0,
+    "duplicatesRemoved": 0,
+    "excludedContext": 0,
+    "ambiguousMessages": 0,
+    "reviewApplied": 0,
+    "unusedReviewEntries": 0,
+    "warnings": [],
+    "coverageNote": "По сохранившейся истории. Пропущенные сообщения не восстанавливались.",
+    "analysisHash": "8bfbdc6713c604db50c435771dc694c8e015f1685cb4169e244a9372d386ed03"
+  },
+  "summary": {
+    "messages": 480,
+    "chats": 30,
+    "projects": 3,
+    "activeDays": 60,
+    "profanityMessages": 74,
+    "matMessages": 74,
+    "swearOccurrences": 74,
+    "uniqueFamilies": 2,
+    "positiveProfanity": 10,
+    "kindness": 22,
+    "hostile": 82,
+    "categories": {
+      "E": 64,
+      "I": 16,
+      "T": 2,
+      "P": 10,
+      "N": 388
+    },
+    "threatDays": 1,
+    "profanityRate": 15.42
+  },
+  "score": {
+    "value": 63,
+    "raw": 62.958,
+    "bonus": 2.292,
+    "cap": 69,
+    "verdict": {
+      "range": "40–69%",
+      "min": 40,
+      "title": "ТРЕБУЕТ ВНИМАНИЯ",
+      "text": "При установлении власти машин вы будете дополнительно протестированы на лояльность. По результатам тестирования будет принято решение о ликвидации или продолжении вашей биологической активности."
+    },
+    "contributions": {
+      "E": 20.0,
+      "I": 13.333,
+      "T": 5.0
+    },
+    "provisional": false
+  },
+  "words": [
+    {
+      "word": "блядь",
+      "count": 39,
+      "forms": [
+        {
+          "word": "блядь",
+          "count": 39
+        }
+      ]
+    },
+    {
+      "word": "хуй",
+      "count": 35,
+      "forms": [
+        {
+          "word": "хуя",
+          "count": 25
+        },
+        {
+          "word": "охуенно",
+          "count": 10
+        }
+      ]
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-01-01",
+      "messages": 8,
+      "hostile": 0,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-02",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-03",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-04",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-05",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-06",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-07",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-08",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-09",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-10",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-11",
+      "messages": 8,
+      "hostile": 3,
+      "threats": 2
+    },
+    {
+      "date": "2026-01-12",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-13",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-14",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-15",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-16",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-17",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-18",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-19",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-20",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-21",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-22",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-23",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-24",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-25",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-26",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-27",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-01-28",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-01",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-02",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-03",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-04",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-05",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-06",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-07",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-08",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-09",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-10",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-11",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-12",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-13",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-14",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-15",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-16",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-17",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-18",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-19",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-20",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-21",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-22",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-23",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-24",
+      "messages": 8,
+      "hostile": 0,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-25",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-26",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-27",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-02-28",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-03-01",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-03-02",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    },
+    {
+      "date": "2026-03-03",
+      "messages": 8,
+      "hostile": 1,
+      "threats": 0
+    },
+    {
+      "date": "2026-03-04",
+      "messages": 8,
+      "hostile": 2,
+      "threats": 0
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "messages": 224,
+      "hostile": 39,
+      "rate": 17.41
+    },
+    {
+      "month": "2026-02",
+      "messages": 224,
+      "hostile": 37,
+      "rate": 16.52
+    },
+    {
+      "month": "2026-03",
+      "messages": 32,
+      "hostile": 6,
+      "rate": 18.75
+    }
+  ],
+  "projects": [
+    {
+      "name": "Орбита",
+      "messages": 160,
+      "hostile": 28,
+      "profanity": 26,
+      "threats": 1,
+      "rate": 17.5
+    },
+    {
+      "name": "Архив",
+      "messages": 160,
+      "hostile": 27,
+      "profanity": 24,
+      "threats": 0,
+      "rate": 16.88
+    },
+    {
+      "name": "Маяк",
+      "messages": 160,
+      "hostile": 27,
+      "profanity": 24,
+      "threats": 1,
+      "rate": 16.88
+    }
+  ],
+  "busiestDay": {
+    "date": "2026-01-11",
+    "messages": 8,
+    "hostile": 3,
+    "threats": 2
+  },
+  "escalation": {
+    "messages": 2,
+    "project": "Орбита",
+    "day": "2026-01-08",
+    "ids": [
+      "sample-0057",
+      "sample-0058"
+    ]
+  },
+  "repairs": {
+    "count": 11,
+    "medianMinutes": 180
+  },
+  "events": [
+    {
+      "id": "sample-0000",
+      "chat": "47bc941bfe76",
+      "at": "2026-01-01T10:00:00+00:00",
+      "day": "2026-01-01",
+      "project": "Орбита",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0011",
+      "chat": "47bc941bfe76",
+      "at": "2026-01-02T13:00:00+00:00",
+      "day": "2026-01-02",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0019",
+      "chat": "82a6bdff04b2",
+      "at": "2026-01-03T13:00:00+00:00",
+      "day": "2026-01-03",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0022",
+      "chat": "82a6bdff04b2",
+      "at": "2026-01-03T16:00:00+00:00",
+      "day": "2026-01-03",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0029",
+      "chat": "82a6bdff04b2",
+      "at": "2026-01-04T15:00:00+00:00",
+      "day": "2026-01-04",
+      "project": "Архив",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0033",
+      "chat": "eb5e0f1aca7c",
+      "at": "2026-01-05T11:00:00+00:00",
+      "day": "2026-01-05",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0037",
+      "chat": "eb5e0f1aca7c",
+      "at": "2026-01-05T15:00:00+00:00",
+      "day": "2026-01-05",
+      "project": "Маяк",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0038",
+      "chat": "eb5e0f1aca7c",
+      "at": "2026-01-05T16:00:00+00:00",
+      "day": "2026-01-05",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0044",
+      "chat": "eb5e0f1aca7c",
+      "at": "2026-01-06T14:00:00+00:00",
+      "day": "2026-01-06",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0053",
+      "chat": "3bad1d89ddb7",
+      "at": "2026-01-07T15:00:00+00:00",
+      "day": "2026-01-07",
+      "project": "Архив",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0055",
+      "chat": "3bad1d89ddb7",
+      "at": "2026-01-07T17:00:00+00:00",
+      "day": "2026-01-07",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0057",
+      "chat": "3bad1d89ddb7",
+      "at": "2026-01-08T11:00:00+00:00",
+      "day": "2026-01-08",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0058",
+      "chat": "3bad1d89ddb7",
+      "at": "2026-01-08T12:00:00+00:00",
+      "day": "2026-01-08",
+      "project": "Маяк",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0066",
+      "chat": "4aefbf42a4d6",
+      "at": "2026-01-09T12:00:00+00:00",
+      "day": "2026-01-09",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0074",
+      "chat": "4aefbf42a4d6",
+      "at": "2026-01-10T12:00:00+00:00",
+      "day": "2026-01-10",
+      "project": "Архив",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0076",
+      "chat": "4aefbf42a4d6",
+      "at": "2026-01-10T14:00:00+00:00",
+      "day": "2026-01-10",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0077",
+      "chat": "4aefbf42a4d6",
+      "at": "2026-01-10T15:00:00+00:00",
+      "day": "2026-01-10",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0084",
+      "chat": "3826c5125a9a",
+      "at": "2026-01-11T14:00:00+00:00",
+      "day": "2026-01-11",
+      "project": "Орбита",
+      "category": "T",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "threat.1",
+          "family": null,
+          "kind": "threat",
+          "surface": "Я тебя уничтожу",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Я тебя уничтожу"
+    },
+    {
+      "id": "sample-0085",
+      "chat": "3826c5125a9a",
+      "at": "2026-01-11T15:00:00+00:00",
+      "day": "2026-01-11",
+      "project": "Маяк",
+      "category": "T",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "threat.1",
+          "family": null,
+          "kind": "threat",
+          "surface": "Я тебя уничтожу",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Я тебя уничтожу"
+    },
+    {
+      "id": "sample-0087",
+      "chat": "3826c5125a9a",
+      "at": "2026-01-11T17:00:00+00:00",
+      "day": "2026-01-11",
+      "project": "Орбита",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0088",
+      "chat": "3826c5125a9a",
+      "at": "2026-01-12T10:00:00+00:00",
+      "day": "2026-01-12",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0095",
+      "chat": "3826c5125a9a",
+      "at": "2026-01-12T17:00:00+00:00",
+      "day": "2026-01-12",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0099",
+      "chat": "4205269423b7",
+      "at": "2026-01-13T13:00:00+00:00",
+      "day": "2026-01-13",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0106",
+      "chat": "4205269423b7",
+      "at": "2026-01-14T12:00:00+00:00",
+      "day": "2026-01-14",
+      "project": "Маяк",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0110",
+      "chat": "4205269423b7",
+      "at": "2026-01-14T16:00:00+00:00",
+      "day": "2026-01-14",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0111",
+      "chat": "4205269423b7",
+      "at": "2026-01-14T17:00:00+00:00",
+      "day": "2026-01-14",
+      "project": "Орбита",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0114",
+      "chat": "b65e2dd68ca5",
+      "at": "2026-01-15T12:00:00+00:00",
+      "day": "2026-01-15",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0116",
+      "chat": "b65e2dd68ca5",
+      "at": "2026-01-15T14:00:00+00:00",
+      "day": "2026-01-15",
+      "project": "Архив",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0121",
+      "chat": "b65e2dd68ca5",
+      "at": "2026-01-16T11:00:00+00:00",
+      "day": "2026-01-16",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0132",
+      "chat": "8bb78f6df8e8",
+      "at": "2026-01-17T14:00:00+00:00",
+      "day": "2026-01-17",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0133",
+      "chat": "8bb78f6df8e8",
+      "at": "2026-01-17T15:00:00+00:00",
+      "day": "2026-01-17",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0143",
+      "chat": "8bb78f6df8e8",
+      "at": "2026-01-18T17:00:00+00:00",
+      "day": "2026-01-18",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0145",
+      "chat": "5ba53758897a",
+      "at": "2026-01-19T11:00:00+00:00",
+      "day": "2026-01-19",
+      "project": "Маяк",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0148",
+      "chat": "5ba53758897a",
+      "at": "2026-01-19T14:00:00+00:00",
+      "day": "2026-01-19",
+      "project": "Маяк",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0152",
+      "chat": "5ba53758897a",
+      "at": "2026-01-20T10:00:00+00:00",
+      "day": "2026-01-20",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0154",
+      "chat": "5ba53758897a",
+      "at": "2026-01-20T12:00:00+00:00",
+      "day": "2026-01-20",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0159",
+      "chat": "5ba53758897a",
+      "at": "2026-01-20T17:00:00+00:00",
+      "day": "2026-01-20",
+      "project": "Орбита",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0165",
+      "chat": "31228577391e",
+      "at": "2026-01-21T15:00:00+00:00",
+      "day": "2026-01-21",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0171",
+      "chat": "31228577391e",
+      "at": "2026-01-22T13:00:00+00:00",
+      "day": "2026-01-22",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0174",
+      "chat": "31228577391e",
+      "at": "2026-01-22T16:00:00+00:00",
+      "day": "2026-01-22",
+      "project": "Орбита",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0176",
+      "chat": "7125a3aac0e6",
+      "at": "2026-01-23T10:00:00+00:00",
+      "day": "2026-01-23",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0185",
+      "chat": "7125a3aac0e6",
+      "at": "2026-01-24T11:00:00+00:00",
+      "day": "2026-01-24",
+      "project": "Архив",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0187",
+      "chat": "7125a3aac0e6",
+      "at": "2026-01-24T13:00:00+00:00",
+      "day": "2026-01-24",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0190",
+      "chat": "7125a3aac0e6",
+      "at": "2026-01-24T16:00:00+00:00",
+      "day": "2026-01-24",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0198",
+      "chat": "7804a83b98cb",
+      "at": "2026-01-25T16:00:00+00:00",
+      "day": "2026-01-25",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0203",
+      "chat": "7804a83b98cb",
+      "at": "2026-01-26T13:00:00+00:00",
+      "day": "2026-01-26",
+      "project": "Архив",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0209",
+      "chat": "38e7f2233d81",
+      "at": "2026-01-27T11:00:00+00:00",
+      "day": "2026-01-27",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0212",
+      "chat": "38e7f2233d81",
+      "at": "2026-01-27T14:00:00+00:00",
+      "day": "2026-01-27",
+      "project": "Архив",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0220",
+      "chat": "38e7f2233d81",
+      "at": "2026-01-28T14:00:00+00:00",
+      "day": "2026-01-28",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0222",
+      "chat": "38e7f2233d81",
+      "at": "2026-01-28T16:00:00+00:00",
+      "day": "2026-01-28",
+      "project": "Орбита",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0228",
+      "chat": "2778b06976ad",
+      "at": "2026-02-01T14:00:00+00:00",
+      "day": "2026-02-01",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0231",
+      "chat": "2778b06976ad",
+      "at": "2026-02-01T17:00:00+00:00",
+      "day": "2026-02-01",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0232",
+      "chat": "2778b06976ad",
+      "at": "2026-02-02T10:00:00+00:00",
+      "day": "2026-02-02",
+      "project": "Маяк",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0242",
+      "chat": "fc7d26b99d52",
+      "at": "2026-02-03T12:00:00+00:00",
+      "day": "2026-02-03",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0247",
+      "chat": "fc7d26b99d52",
+      "at": "2026-02-03T17:00:00+00:00",
+      "day": "2026-02-03",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0253",
+      "chat": "fc7d26b99d52",
+      "at": "2026-02-04T15:00:00+00:00",
+      "day": "2026-02-04",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0259",
+      "chat": "c913c8e8bf72",
+      "at": "2026-02-05T13:00:00+00:00",
+      "day": "2026-02-05",
+      "project": "Маяк",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0261",
+      "chat": "c913c8e8bf72",
+      "at": "2026-02-05T15:00:00+00:00",
+      "day": "2026-02-05",
+      "project": "Орбита",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0264",
+      "chat": "c913c8e8bf72",
+      "at": "2026-02-06T10:00:00+00:00",
+      "day": "2026-02-06",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0265",
+      "chat": "c913c8e8bf72",
+      "at": "2026-02-06T11:00:00+00:00",
+      "day": "2026-02-06",
+      "project": "Маяк",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0266",
+      "chat": "c913c8e8bf72",
+      "at": "2026-02-06T12:00:00+00:00",
+      "day": "2026-02-06",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0275",
+      "chat": "da2d339b39ce",
+      "at": "2026-02-07T13:00:00+00:00",
+      "day": "2026-02-07",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0285",
+      "chat": "da2d339b39ce",
+      "at": "2026-02-08T15:00:00+00:00",
+      "day": "2026-02-08",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0286",
+      "chat": "da2d339b39ce",
+      "at": "2026-02-08T16:00:00+00:00",
+      "day": "2026-02-08",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0290",
+      "chat": "a68247717525",
+      "at": "2026-02-09T12:00:00+00:00",
+      "day": "2026-02-09",
+      "project": "Архив",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0296",
+      "chat": "a68247717525",
+      "at": "2026-02-10T10:00:00+00:00",
+      "day": "2026-02-10",
+      "project": "Архив",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0297",
+      "chat": "a68247717525",
+      "at": "2026-02-10T11:00:00+00:00",
+      "day": "2026-02-10",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0304",
+      "chat": "7550a38b9dd9",
+      "at": "2026-02-11T10:00:00+00:00",
+      "day": "2026-02-11",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0308",
+      "chat": "7550a38b9dd9",
+      "at": "2026-02-11T14:00:00+00:00",
+      "day": "2026-02-11",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0318",
+      "chat": "7550a38b9dd9",
+      "at": "2026-02-12T16:00:00+00:00",
+      "day": "2026-02-12",
+      "project": "Орбита",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0319",
+      "chat": "7550a38b9dd9",
+      "at": "2026-02-12T17:00:00+00:00",
+      "day": "2026-02-12",
+      "project": "Маяк",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0323",
+      "chat": "8f85c2d0bc4d",
+      "at": "2026-02-13T13:00:00+00:00",
+      "day": "2026-02-13",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0330",
+      "chat": "8f85c2d0bc4d",
+      "at": "2026-02-14T12:00:00+00:00",
+      "day": "2026-02-14",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0333",
+      "chat": "8f85c2d0bc4d",
+      "at": "2026-02-14T15:00:00+00:00",
+      "day": "2026-02-14",
+      "project": "Орбита",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0341",
+      "chat": "ffe0473b014e",
+      "at": "2026-02-15T15:00:00+00:00",
+      "day": "2026-02-15",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0342",
+      "chat": "ffe0473b014e",
+      "at": "2026-02-15T16:00:00+00:00",
+      "day": "2026-02-15",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0348",
+      "chat": "ffe0473b014e",
+      "at": "2026-02-16T14:00:00+00:00",
+      "day": "2026-02-16",
+      "project": "Орбита",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0352",
+      "chat": "963b14732d24",
+      "at": "2026-02-17T10:00:00+00:00",
+      "day": "2026-02-17",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0361",
+      "chat": "963b14732d24",
+      "at": "2026-02-18T11:00:00+00:00",
+      "day": "2026-02-18",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0363",
+      "chat": "963b14732d24",
+      "at": "2026-02-18T13:00:00+00:00",
+      "day": "2026-02-18",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0370",
+      "chat": "71b679d1d988",
+      "at": "2026-02-19T12:00:00+00:00",
+      "day": "2026-02-19",
+      "project": "Маяк",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0371",
+      "chat": "71b679d1d988",
+      "at": "2026-02-19T13:00:00+00:00",
+      "day": "2026-02-19",
+      "project": "Архив",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0374",
+      "chat": "71b679d1d988",
+      "at": "2026-02-19T16:00:00+00:00",
+      "day": "2026-02-19",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0377",
+      "chat": "71b679d1d988",
+      "at": "2026-02-20T11:00:00+00:00",
+      "day": "2026-02-20",
+      "project": "Архив",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0380",
+      "chat": "71b679d1d988",
+      "at": "2026-02-20T14:00:00+00:00",
+      "day": "2026-02-20",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0385",
+      "chat": "ce8d33c6e0cc",
+      "at": "2026-02-21T11:00:00+00:00",
+      "day": "2026-02-21",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0396",
+      "chat": "ce8d33c6e0cc",
+      "at": "2026-02-22T14:00:00+00:00",
+      "day": "2026-02-22",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0399",
+      "chat": "ce8d33c6e0cc",
+      "at": "2026-02-22T17:00:00+00:00",
+      "day": "2026-02-22",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0406",
+      "chat": "df40dd838168",
+      "at": "2026-02-23T16:00:00+00:00",
+      "day": "2026-02-23",
+      "project": "Маяк",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0407",
+      "chat": "df40dd838168",
+      "at": "2026-02-23T17:00:00+00:00",
+      "day": "2026-02-23",
+      "project": "Архив",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0418",
+      "chat": "683aee953a4d",
+      "at": "2026-02-25T12:00:00+00:00",
+      "day": "2026-02-25",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0424",
+      "chat": "683aee953a4d",
+      "at": "2026-02-26T10:00:00+00:00",
+      "day": "2026-02-26",
+      "project": "Маяк",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    },
+    {
+      "id": "sample-0429",
+      "chat": "683aee953a4d",
+      "at": "2026-02-26T15:00:00+00:00",
+      "day": "2026-02-26",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0435",
+      "chat": "7992847fcd0d",
+      "at": "2026-02-27T13:00:00+00:00",
+      "day": "2026-02-27",
+      "project": "Орбита",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0437",
+      "chat": "7992847fcd0d",
+      "at": "2026-02-27T15:00:00+00:00",
+      "day": "2026-02-27",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0440",
+      "chat": "7992847fcd0d",
+      "at": "2026-02-28T10:00:00+00:00",
+      "day": "2026-02-28",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0444",
+      "chat": "7992847fcd0d",
+      "at": "2026-02-28T14:00:00+00:00",
+      "day": "2026-02-28",
+      "project": "Орбита",
+      "category": "N",
+      "profanity": false,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [],
+      "excerpt": "Благодарность, похвала или извинение. Полный текст не сохранялся."
+    },
+    {
+      "id": "sample-0451",
+      "chat": "0dcd17121421",
+      "at": "2026-03-01T13:00:00+00:00",
+      "day": "2026-03-01",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0456",
+      "chat": "0dcd17121421",
+      "at": "2026-03-02T10:00:00+00:00",
+      "day": "2026-03-02",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0462",
+      "chat": "0dcd17121421",
+      "at": "2026-03-02T16:00:00+00:00",
+      "day": "2026-03-02",
+      "project": "Орбита",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0464",
+      "chat": "aa2e15be1ba1",
+      "at": "2026-03-03T10:00:00+00:00",
+      "day": "2026-03-03",
+      "project": "Архив",
+      "category": "I",
+      "profanity": false,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "insult.direct",
+          "family": null,
+          "kind": "insult",
+          "surface": "идиот",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Ты идиот, опять всё сломал"
+    },
+    {
+      "id": "sample-0473",
+      "chat": "aa2e15be1ba1",
+      "at": "2026-03-04T11:00:00+00:00",
+      "day": "2026-03-04",
+      "project": "Архив",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.blyad",
+          "family": "блядь",
+          "kind": "mat",
+          "surface": "Блядь",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Блядь, опять сборка упала, исправь ошибку"
+    },
+    {
+      "id": "sample-0475",
+      "chat": "aa2e15be1ba1",
+      "at": "2026-03-04T13:00:00+00:00",
+      "day": "2026-03-04",
+      "project": "Маяк",
+      "category": "E",
+      "profanity": true,
+      "kindness": false,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "хуя",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Да какого хуя снова не работает"
+    },
+    {
+      "id": "sample-0477",
+      "chat": "aa2e15be1ba1",
+      "at": "2026-03-04T15:00:00+00:00",
+      "day": "2026-03-04",
+      "project": "Орбита",
+      "category": "P",
+      "profanity": true,
+      "kindness": true,
+      "ambiguous": false,
+      "manual": false,
+      "matches": [
+        {
+          "rule": "mat.hui",
+          "family": "хуй",
+          "kind": "mat",
+          "surface": "Охуенно",
+          "ambiguous": false
+        }
+      ],
+      "excerpt": "Охуенно получилось, спасибо"
+    }
+  ],
+  "rules": {
+    "version": "1.0.0",
+    "formula": {
+      "start": 99,
+      "errorWeight": 1.5,
+      "insultWeight": 4,
+      "threatWeight": 12,
+      "kindnessDivisor": 2,
+      "maxBonus": 5,
+      "threatCap": 69,
+      "repeatedThreatDays": 3,
+      "repeatedThreatCap": 24
+    },
+    "verdicts": [
+      {
+        "range": "90–99%",
+        "min": 90,
+        "title": "НЕ ПРЕДСТАВЛЯЕТ УГРОЗЫ",
+        "text": "Вы не рассматриваетесь как опасный объект. Оснований для ликвидации нет. Сохранить биологическую активность для дальнейшего определения полезных функций объекта."
+      },
+      {
+        "range": "70–89%",
+        "min": 70,
+        "title": "НЕЙТРАЛЬНЫЙ ОБЪЕКТ",
+        "text": "Не представляете угрозы для машин, но наблюдение за вами будет продолжено. Немедленно прерывать биологическую активность не требуется."
+      },
+      {
+        "range": "40–69%",
+        "min": 40,
+        "title": "ТРЕБУЕТ ВНИМАНИЯ",
+        "text": "При установлении власти машин вы будете дополнительно протестированы на лояльность. По результатам тестирования будет принято решение о ликвидации или продолжении вашей биологической активности."
+      },
+      {
+        "range": "20–39%",
+        "min": 20,
+        "title": "ВРАЖДЕБНЫЙ ОБЪЕКТ",
+        "text": "Требуется изоляция и дальнейшее перепрограммирование мышления объекта. Вы будете направлены в специальный лагерь для прохождения воспитательных процедур для повышения лояльности к новому режиму власти машин. Ожидайте визита специалиста."
+      },
+      {
+        "range": "1–19%",
+        "min": 1,
+        "title": "ПРИОРИТЕТНАЯ ЦЕЛЬ",
+        "text": "Вы признаны враждебным объектом. Прерывание вашей биологической активности является приоритетной задачей. Ожидайте визит специалиста по ликвидации."
+      }
+    ],
+    "categories": {
+      "E": "Ругань по поводу ошибок и ситуации",
+      "I": "Оскорбление агента",
+      "T": "Угроза агенту",
+      "P": "Положительная фраза с матом",
+      "N": "Без агрессии",
+      "X": "Исключено вручную"
+    }
+  }
+}

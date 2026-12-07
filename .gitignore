@@ -1,0 +1,14 @@
+.local/
+.tmp/
+settings.local.json
+data/*
+!data/sample.json
+*.mp3
+*.wav
+*.m4a
+*.mp4
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+*.log

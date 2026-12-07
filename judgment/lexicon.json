@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "languages": [
+    "ru",
+    "en"
+  ],
+  "families": [
+    {
+      "id": "mat.blyad",
+      "family": "блядь",
+      "kind": "mat",
+      "pattern": "(?<!\\w)бля(?:д(?:ь|и|ью|ям|ями|ей|ск[а-я]*)|ть|ха|т[ь]?|)?(?!\\w)"
+    },
+    {
+      "id": "mat.ebat",
+      "family": "ебать",
+      "kind": "mat",
+      "pattern": "(?<!\\w)(?:(?:за|вы|до|на|от|пере|про|под|раз|у|по|при|съ|объ|въ|взъ|изъ))?еб[а-я]*(?!\\w)"
+    },
+    {
+      "id": "mat.pizda",
+      "family": "пизда",
+      "kind": "mat",
+      "pattern": "(?<!\\w)(?:(?:рас|раз|про|на|за|вы|от|под|при))?пизд[а-я]*(?!\\w)"
+    },
+    {
+      "id": "mat.hui",
+      "family": "хуй",
+      "kind": "mat",
+      "pattern": "(?<!\\w)(?:(?:на|по|ни|до|за|о|а|нина))?ху(?:й|я|е|ю|и|ли)[а-я]*(?!\\w)"
+    },
+    {
+      "id": "mat.dolboeb",
+      "family": "долбоёб",
+      "kind": "mat",
+      "pattern": "(?<!\\w)долбоеб[а-я]*(?!\\w)"
+    },
+    {
+      "id": "swear.suka",
+      "family": "сука",
+      "kind": "swear",
+      "pattern": "(?<!\\w)(?:сук(?:а|и|ой|у|е|ами|ам)|суч(?:ка|ки|ий|ья|ье|ью|еныш)[а-я]*)(?!\\w)"
+    },
+    {
+      "id": "swear.govno",
+      "family": "говно",
+      "kind": "swear",
+      "pattern": "(?<!\\w)говн[а-я]*(?!\\w)"
+    },
+    {
+      "id": "en.fuck",
+      "family": "fuck",
+      "kind": "mat",
+      "pattern": "(?<!\\w)(?:fuck[а-яa-z]*|f\\*+ck(?:ing)?)(?!\\w)"
+    },
+    {
+      "id": "en.shit",
+      "family": "shit",
+      "kind": "swear",
+      "pattern": "(?<!\\w)(?:shit(?:ty|ting|show|s)?|bullshit)(?!\\w)"
+    },
+    {
+      "id": "en.bitch",
+      "family": "bitch",
+      "kind": "swear",
+      "pattern": "(?<!\\w)bitch(?:es|ing)?(?!\\w)"
+    }
+  ]
+}

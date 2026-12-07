@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0808" />
+    <title>Judgment Day Wrapped 2026</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#stage">К содержимому</a>
+    <div class="shell">
+      <header class="topline">
+        <a class="brand" href="#home" aria-label="Judgment Day Wrapped: начало"
+          ><img src="assets/mark.svg" alt="" width="30" height="30" /><span
+            >JUDGMENT DAY<span class="brand-sub"
+              >PERSONAL ARCHIVE / <span id="header-year">2026</span></span
+            ></span
+          ></a
+        >
+        <div class="header-state">
+          <span class="status-light" aria-hidden="true"></span
+          ><span id="source-state">ПОДКЛЮЧЕНИЕ</span
+          ><span id="sample-badge" hidden>ДЕМО</span>
+        </div>
+        <button
+          class="icon-control"
+          id="contents-button"
+          type="button"
+          aria-label="Открыть список экранов"
+          title="Список экранов"
+        >
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+          >
+            <path
+              d="M3 6h18M3 12h18M3 18h18"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+          </svg>
+        </button>
+      </header>
+      <main id="stage" tabindex="-1">
+        <div class="loading">
+          <span class="terminal-cursor" aria-hidden="true"></span>ЧТЕНИЕ
+          ЛОКАЛЬНОГО ДОСЬЕ
+        </div>
+      </main>
+      <footer class="console">
+        <div class="progress-line" aria-hidden="true">
+          <span id="progress-fill"></span>
+        </div>
+        <div class="console-row">
+          <div class="page-position">
+            <span id="page-number">01</span><span class="muted">/ 16</span
+            ><span id="page-label">ОБНАРУЖЕНИЕ</span>
+          </div>
+          <div class="sound-controls">
+            <button
+              type="button"
+              id="audio-toggle"
+              aria-pressed="false"
+              title="Музыка"
+            >
+              ЗВУК ВЫКЛ
+            </button>
+            <label class="volume-label" for="volume"
+              >Громкость <span id="volume-value">50%</span></label
+            ><input
+              id="volume"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Громкость музыки"
+            />
+          </div>
+          <nav class="page-controls" aria-label="Переключение экранов">
+            <button type="button" id="prev" aria-label="Предыдущий экран">
+              ←<span>НАЗАД</span></button
+            ><button type="button" id="next" aria-label="Следующий экран">
+              <span>ДАЛЕЕ</span>→
+            </button>
+          </nav>
+        </div>
+        <div class="bottomline">
+          <span id="record-id">ДОСЬЕ НЕ ЗАГРУЖЕНО</span
+          ><button type="button" id="rules-button">МЕТОДИКА И ПРАВИЛА</button>
+        </div>
+      </footer>
+    </div>
+    <dialog id="contents" aria-labelledby="contents-title">
+      <div class="dialog-head">
+        <h1 id="contents-title">Содержание досье</h1>
+        <form method="dialog">
+          <button type="submit" autofocus>Закрыть ×</button>
+        </form>
+      </div>
+      <div id="contents-list"></div>
+    </dialog>
+    <dialog id="evidence" aria-labelledby="evidence-title">
+      <div class="dialog-head">
+        <h1 id="evidence-title">Материалы дела</h1>
+        <form method="dialog">
+          <button type="submit" autofocus>Закрыть ×</button>
+        </form>
+      </div>
+      <p class="dialog-note">
+        Короткие обезличенные фрагменты. Категорию определяют локальные правила;
+        спорные случаи требуют проверки.
+      </p>
+      <div class="evidence-filters">
+        <label
+          >Категория<select id="evidence-category">
+            <option value="all">Все совпадения</option>
+            <option value="profanity">Мат и брань</option>
+            <option value="E">Ругань об ошибках и ситуации</option>
+            <option value="I">Оскорбления агента</option>
+            <option value="T">Угрозы агенту</option>
+            <option value="P">Положительный мат</option>
+            <option value="kindness">Благодарности и извинения</option>
+            <option value="ambiguous">Спорные совпадения</option>
+          </select></label
+        ><label
+          >Поиск по фрагменту<input
+            id="evidence-search"
+            type="search"
+            placeholder="Слово или проект"
+            autocomplete="off"
+        /></label>
+      </div>
+      <p id="evidence-count" role="status"></p>
+      <div id="evidence-list"></div>
+      <button id="more-evidence" type="button">Показать ещё</button
+      ><button id="download-review" type="button">
+        Скачать шаблон ручной проверки
+      </button>
+      <p class="dialog-note">
+        Решения можно записать в .local/review.json и повторить сбор. Это
+        изменит только вашу локальную разметку.
+      </p>
+    </dialog>
+    <dialog id="method" aria-labelledby="method-title">
+      <div class="dialog-head">
+        <h1 id="method-title">Правила симуляции</h1>
+        <form method="dialog">
+          <button type="submit" autofocus>Закрыть ×</button>
+        </form>
+      </div>
+      <div id="method-content"></div>
+    </dialog>
+    <audio id="theme" preload="none" loop></audio>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  </body>
+</html>
