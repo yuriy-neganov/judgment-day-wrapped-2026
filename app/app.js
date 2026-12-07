@@ -324,7 +324,7 @@ function setupScreens() {
               actions(evidenceButton("Сообщения с матом", "profanity")),
             ),
             notes([
-              ["Строго обсценная лексика", `${num(s.matMessages)} сообщений`],
+              ["Сообщений с матом", num(s.matMessages)],
               ["Ругань об ошибках и ситуации", num(c.E)],
               ["Оскорбления агента", num(c.I)],
               ["Угрозы агенту", num(c.T)],
