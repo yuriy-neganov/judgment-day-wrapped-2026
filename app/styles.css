@@ -957,28 +957,6 @@ dialog::backdrop {
 .sheet {
   position: relative;
 }
-.audio-file-label {
-  display: inline-flex;
-  align-items: center;
-  position: relative;
-  border: 1px solid var(--line);
-  min-height: 44px;
-  padding: 10px 15px;
-  cursor: pointer;
-  font-size: 11px;
-  color: var(--muted);
-}
-.audio-file-label input {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  opacity: 0;
-  cursor: pointer;
-}
-.audio-file-label:focus-within {
-  outline: 2px solid var(--amber);
-  outline-offset: 4px;
-}
 @keyframes scan {
   from {
     transform: translateY(0);

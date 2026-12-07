@@ -112,8 +112,7 @@ let data,
   health = {},
   evidenceLimit = 30,
   evidenceKind = "all",
-  started = false,
-  audioURL;
+  started = false;
 const stage = $("#stage");
 const audio = $("#theme");
 audio.volume = 0.5;
@@ -186,24 +185,6 @@ function introBlock(heading, lede, ...children) {
     ...children,
   );
 }
-function filePicker() {
-  const input = el("input", {
-    type: "file",
-    accept: "audio/mpeg,.mp3",
-    "aria-label": "Выбрать локальную музыку",
-    onchange: (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      if (audioURL) URL.revokeObjectURL(audioURL);
-      audioURL = URL.createObjectURL(file);
-      audio.src = audioURL;
-      health.music = true;
-      if (started) playAudio();
-      else announce("Музыка выбрана. Запустится после начала проверки.");
-    },
-  });
-  return el("label.audio-file-label", "Выбрать музыку", input);
-}
 function setupScreens() {
   const s = data.summary,
     c = s.categories,
@@ -239,7 +220,6 @@ function setupScreens() {
                   "НАЧАТЬ ПРОВЕРКУ",
                   " ↗",
                 ),
-                filePicker(),
               ),
               el(
                 "div.case-meta",
@@ -266,7 +246,7 @@ function setupScreens() {
                 "p.fineprint",
                 health.music
                   ? "Музыкальная тема подключена. Начальная громкость 50%."
-                  : "Музыка не подключена. Можно выбрать локальный MP3; проверка работает и без звука.",
+                  : "Музыкальная тема недоступна.",
               ),
             ),
             portrait(),
@@ -875,7 +855,7 @@ function goTo(id, { push = true, focus = true } = {}) {
 }
 function start() {
   started = true;
-  if (health.music || audioURL) playAudio();
+  if (health.music) playAudio();
   goTo("memory");
 }
 async function playAudio() {
@@ -885,7 +865,7 @@ async function playAudio() {
     updateAudio();
   } catch {
     announce(
-      "Звук не запустился. Можно выбрать другой локальный MP3 или продолжить без музыки.",
+      "Не удалось запустить заданную музыкальную тему.",
     );
     updateAudio();
   }
@@ -899,9 +879,9 @@ $("#audio-toggle").addEventListener("click", () => {
   if (!audio.paused) {
     audio.pause();
     updateAudio();
-  } else if (health.music || audioURL) playAudio();
+  } else if (health.music) playAudio();
   else
-    announce("Музыка не подключена. Выберите локальный MP3 на первом экране.");
+    announce("Заданная музыкальная тема недоступна.");
 });
 $("#volume").addEventListener("input", (e) => {
   audio.volume = Number(e.target.value) / 100;
