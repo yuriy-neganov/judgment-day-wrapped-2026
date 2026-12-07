@@ -13,10 +13,13 @@ PORT=int(os.environ.get('PORT','5186'))
 
 def music():
     try:
-        settings=json.loads((ROOT/'settings.local.json').read_text(encoding='utf-8'))
-        path=Path(settings.get('musicPath') or '').expanduser()
+        local=ROOT/'settings.local.json'
+        settings=json.loads(local.read_text(encoding='utf-8')) if local.exists() else {}
+        configured=settings.get('musicPath')
+        path=Path(configured).expanduser() if configured else ROOT/'app/assets/audio/theme.mp3'
+        if not path.is_absolute():path=ROOT/path
         return path if path.is_file() and path.suffix.lower()=='.mp3' else None
-    except (OSError,ValueError):return None
+    except (OSError,ValueError,TypeError):return None
 
 class Handler(BaseHTTPRequestHandler):
     def log_message(self,format,*args):pass
@@ -28,7 +31,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(403);return
         path=unquote(urlsplit(self.path).path)
         if path=='/api/health':
-            body=json.dumps({'app':'judgment-day-wrapped','version':'0.1.0','personalData':(ROOT/'data/report.json').is_file(),'music':music() is not None}).encode()
+            body=json.dumps({'app':'judgment-day-wrapped','version':'0.2.0','personalData':(ROOT/'data/report.json').is_file(),'music':music() is not None}).encode()
             self.send_response(200);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers()
             if not head:self.wfile.write(body)
             return

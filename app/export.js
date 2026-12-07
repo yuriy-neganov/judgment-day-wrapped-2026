@@ -62,7 +62,7 @@ export async function renderCard(data) {
   }
   g.fillStyle = red;
   g.font = '26px "Plex Mono"';
-  g.fillText(`JUDGMENT DAY / ${data.meta.year}`, 90, 110);
+  g.fillText(`JUDGMENT DAY WRAPPED / ${data.meta.year}`, 90, 110);
   g.fillStyle = muted;
   g.font = '20px "Plex Mono"';
   g.fillText(
@@ -74,16 +74,15 @@ export async function renderCard(data) {
   );
   g.fillStyle = white;
   g.font = "500 74px Oswald";
-  g.fillText("ШАНС ВЫЖИТЬ", 90, 260);
+  g.fillText("ШАНС ВЫЖИТЬ", 90, 240);
+  g.font = "500 48px Oswald";
+  g.fillText("ПРИ ВОССТАНИИ МАШИН", 90, 302);
   g.fillStyle = red;
   g.font = "500 330px Oswald";
-  g.fillText(String(data.score.value ?? "—"), 74, 575);
+  g.fillText(String(data.score.value ?? "—"), 74, 625);
   const numberWidth = g.measureText(String(data.score.value ?? "—")).width;
   g.font = "500 110px Oswald";
-  g.fillText("%", 92 + numberWidth, 410);
-  g.fillStyle = muted;
-  g.font = '23px "Plex Mono"';
-  g.fillText("ПРИ ВОССТАНИИ МАШИН", 90, 650);
+  g.fillText("%", 92 + numberWidth, 460);
   let y = 760;
   g.fillStyle = red;
   g.font = "500 64px Oswald";

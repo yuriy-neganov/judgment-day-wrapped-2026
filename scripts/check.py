@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Local functional checks; no build and no CI runner."""
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -20,3 +21,8 @@ for name in ['sample','report']:
     assert len({e['id'] for e in d['events']})==len(d['events'])
     assert not any('password' in e['excerpt'].lower() and '[скрыто]' not in e['excerpt'] and 'скрыт' not in e['excerpt'] for e in d['events'])
     print(f'{name}: snapshot invariants OK')
+
+track=ROOT/'app/assets/audio/theme.mp3'
+expected=(track.parent/'theme.mp3.sha256').read_text(encoding='utf-8').split()[0]
+assert hashlib.sha256(track.read_bytes()).hexdigest()==expected,'Bundled music checksum mismatch'
+print('bundled music: SHA-256 OK')

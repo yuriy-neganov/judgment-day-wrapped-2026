@@ -1,13 +1,12 @@
-# Judgment Day Wrapped
+# Judgment Day Wrapped: инструкции агенту
 
-Local, reproducible, Russian-language year-in-review for Codex messages. Read ROADMAP.md first.
-
-- No build step or runtime dependencies. Python 3.10+ and a modern browser.
-- GitHub-hosted runners and cloud CI fallback are prohibited. Builds/CI only on a confirmed owner-operated server. Data collection and browser QA may run on the owner's Mac; report actual execution location.
-- Read Codex databases in read-only mode. Never read credentials, copy source databases, or send history to APIs.
-- Keep personal reports, settings, review decisions, music, and QA screenshots out of Git. Only invented demo data belongs in data/sample.json.
-- Treat classification as versioned, deterministic rules, not a medical/psychological assessment or a real survival prediction. Keep the formula inspectable.
-- Do not silently change the five owner-approved verdict texts in judgment/rules.json.
-- Count profanity about errors as well as agent-directed abuse. Keep positive profanity distinct. Avoid counting code, quotations and injected instructions as user abuse.
-- Use native buttons, dialog and form controls; preserve keyboard operation, visible focus, 44px targets, pointer cancellation and reduced motion. Check actual text wrapping on mobile, intermediate and desktop widths without changing owner wording.
-- Maintain one ROADMAP.md. Report results in Russian in chat; do not generate standalone reports/archives without an explicit request. Machine QA evidence is allowed in .tmp/.
+1. Прочитай ROADMAP.md, START-HERE.md, DESIGN.md и README.md. Сохраняй существующий проект: персонализация меняет данные, а не согласованный интерфейс. Не требуй навыков или файлов с компьютера автора; все необходимые правила находятся в этом репозитории.
+2. Работай с историей текущего пользователя и его разрешением. Codex читается штатным сборщиком; другой экспорт адаптируется к JSON из README. Не заявляй поддержку чужого формата без реальной проверки. Не подменяй отсутствующую историю демонстрацией.
+3. Базы Codex открывай только для чтения. Не читай учётные данные, не копируй исходные БД и не отправляй переписку внешним API. Временные материалы держи в .tmp/, личный импорт и ручную разметку — в .local/.
+4. Python 3.10+ и браузер, без сборки и runtime-зависимостей. Не добавляй npm install, API-ключи, облачную обработку или CI ради запуска. GitHub-hosted runners и облачный fallback запрещены; сборки/CI допустимы только на подтверждённом собственном сервере. Локальные сбор данных и QA разрешены; всегда указывай фактическое место проверки.
+5. В Git не входят настройки, личный report.json, сырая история, персональные PNG и QA-материалы. Исключения: вымышленный data/sample.json и утверждённый app/assets/audio/theme.mp3 с контрольной суммой. Музыка запускается штатно на 50%; выбора другого файла в UI нет.
+6. Следуй DESIGN.md. Не добавляй в публичную часть формулы, штрафы, бонусы, версии, хеши, правила классификатора, технические ID, ручную разметку и служебные пояснения о сохранении/музыке/публикации. Техническая документация остаётся в README. Не придумывай дополнительные возможности без задания пользователя.
+7. Пять текстов вердиктов в judgment/rules.json сохраняй дословно. Расчёт версионированный и детерминированный; ругань об ошибках тоже учитывается, положительный мат отделён от агрессии. Код, цитаты и внедрённый служебный контекст не считать авторской руганью. Любое изменение словаря или формулы требует явного задания и проверки.
+8. Сохраняй native controls, клавиатуру, видимый фокус, цели от 44×44 px, отмену указателя и reduced-motion. Подвал закреплён снизу, контент не перекрывается. Проверяй фактические переносы на мобильной, промежуточной и настольной ширине; сохраняй слова и пунктуацию. Не допускай обрезки крупных цифр.
+9. Веди единственную ROADMAP.md. Исторические результаты автора не считать проверками нового пользователя. Для его персонализации добавь текущую задачу с его фактическими проверками и ограничениями; завершение ставь только после проверки. Новая задача пользователя имеет приоритет над прежним планом.
+10. Перед передачей проверь `python3 scripts/check.py`, сбор с `--verify`, отображение личного результата и исключения Git. Для повторения используй фиксированный cutoff и сравни analysisHash. Не заявляй проверенными ОС, браузеры, устройства и источники, которыми не пользовался. Итог пиши по-русски в чат; отдельные отчёты и архивы создавай только по прямому запросу. Свои QA-браузеры закрывай, личные данные и нужные доказательства сохраняй.

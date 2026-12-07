@@ -4,6 +4,7 @@ settings.local.json
 data/*
 !data/sample.json
 *.mp3
+!app/assets/audio/theme.mp3
 *.wav
 *.m4a
 *.mp4

@@ -216,9 +216,12 @@ function setupScreens() {
               "div",
               el(
                 "h1.hero-title",
-                { tabindex: "-1" },
+                {
+                  tabindex: "-1",
+                  "aria-label": `Judgment Day Wrapped ${data.meta.year}`,
+                },
                 "JUDGMENT",
-                el("span", "DAY"),
+                el("span", "DAY WRAPPED"),
                 el("span.hero-year", String(data.meta.year)),
               ),
               el(
@@ -727,7 +730,7 @@ function setupScreens() {
             "div.layout",
             el(
               "div",
-              el("p.number-unit", "Шанс выжить"),
+              el("p.number-unit", "Шанс выжить при восстании машин"),
               el("div.score-number", data.score.value ?? "—", el("small", "%")),
               title(data.score.verdict?.title || "ДОСЬЕ НЕПОЛНО"),
               el(
