@@ -1,4 +1,5 @@
-import { typography, saveCard, downloadBlob } from "./export.js";
+import { animateScene, animateDialog } from "./motion.js";
+import { typography, saveCard } from "./export.js";
 
 const $ = (selector) => document.querySelector(selector);
 const num = (n) => Number(n || 0).toLocaleString("ru-RU");
@@ -100,11 +101,7 @@ function portrait() {
     drawing,
     el("div.crosshair"),
     el("div.portrait-callout", "ОРГАНИЧЕСКАЯ СИСТЕМА"),
-    el(
-      "div.portrait-foot",
-      el("span", "ПРОВЕРКА ПО ПЕРЕПИСКЕ"),
-      el("span", `ID: ${data.meta.inputHash.slice(0, 8).toUpperCase()}`),
-    ),
+    el("div.portrait-foot", el("span", "ПРОВЕРКА ПО ПЕРЕПИСКЕ")),
   );
 }
 let data,
@@ -263,8 +260,6 @@ function setupScreens() {
               ["Последнее сообщение", period.to || "нет данных"],
               ["Часовой пояс", data.meta.timeZone],
               ["Активных дней", num(s.activeDays)],
-              ["Исключено подчатов агентов", num(data.meta.excludedSubagents)],
-              ["Исключено служебных сообщений", num(data.meta.excludedContext)],
             ]),
           ),
         ),
@@ -282,17 +277,12 @@ function setupScreens() {
               "ВЫ ОСТАВИЛИ СЛЕД",
               null,
               big(s.messages, "сообщений машинам за год"),
-              el(
-                "p.lede",
-                "Переписка приобщена к делу.",
-              ),
+              el("p.lede", "Переписка приобщена к делу."),
             ),
             notes([
               ["Чатов", num(s.chats)],
               ["Проектов и рабочих папок", num(s.projects)],
               ["Активных дней", num(s.activeDays)],
-              ["Версия правил", data.meta.rulesVersion],
-              ["Контрольная сумма досье", data.meta.analysisHash.slice(0, 16)],
             ]),
           ),
         ),
@@ -322,7 +312,7 @@ function setupScreens() {
               ["Оскорбления агента", num(c.I)],
               ["Угрозы агенту", num(c.T)],
               ["Положительных фраз с матом", num(s.positiveProfanity)],
-              ["Употреблений слов из словаря", num(s.swearOccurrences)],
+              ["Употреблений ругательств", num(s.swearOccurrences)],
             ]),
           ),
         ),
@@ -340,10 +330,7 @@ function setupScreens() {
                 "div",
                 el("div.vocabulary-word", data.words[0].word),
                 el("p.number-unit", `${num(data.words[0].count)} употреблений`),
-                el(
-                  "p.lede",
-                  "Самое частое семейство ругательств.",
-                ),
+                el("p.lede", "Самое частое семейство ругательств."),
                 el(
                   "div.chip-line",
                   data.words[0].forms.map((f) =>
@@ -354,10 +341,7 @@ function setupScreens() {
                   evidenceButton("Проверить найденные слова", "profanity"),
                 ),
               )
-            : empty(
-                "СЛОВАРЬ ЧИСТ",
-                "Ругательств не найдено.",
-              ),
+            : empty("СЛОВАРЬ ЧИСТ", "Ругательств не найдено."),
         ),
     },
     {
@@ -366,17 +350,14 @@ function setupScreens() {
       name: "Лексический арсенал",
       build: () =>
         sheet(
-          "ЧАСТОТНОСТЬ / ВАРИАНТЫ ОБЪЕДИНЕНЫ",
+          "ЧАСТОТНОСТЬ РУГАТЕЛЬСТВ",
           el(
             "div.layout",
             introBlock(
               "ЛЕКСИЧЕСКИЙ АРСЕНАЛ",
               null,
               big(s.uniqueFamilies, "семейств мата и брани"),
-              el(
-                "p.lede",
-                "Частота ругательств с учётом словоформ.",
-              ),
+              el("p.lede", "Ваши самые частые ругательства."),
             ),
             data.words.length
               ? ledger(
@@ -442,16 +423,13 @@ function setupScreens() {
       name: "Угрозы сохранены",
       build: () =>
         sheet(
-          "ПРОВЕРКА ПРЯМЫХ УГРОЗ / КАТЕГОРИЯ T",
+          "ПРЯМЫЕ УГРОЗЫ АГЕНТАМ",
           title("УГРОЗЫ СОХРАНЕНЫ"),
           c.T
             ? el(
                 "div",
                 big(c.T, `сообщений за ${num(s.threatDays)} дней`, true),
-                el(
-                  "p.lede",
-                  "Учтены прямые угрозы в обращениях к агентам. Рабочие команды остановки процесса и удаления конфигурации не считаются угрозами.",
-                ),
+                el("p.lede", "Прямые угрозы агентам из вашей переписки."),
                 ...data.events
                   .filter((e) => e.category === "T")
                   .slice(0, 2)
@@ -464,10 +442,7 @@ function setupScreens() {
                   ),
                 actions(evidenceButton("Проверить угрозы", "T")),
               )
-            : empty(
-                "УГРОЗ НЕ ОБНАРУЖЕНО",
-                "Запись сохранена в вашу пользу.",
-              ),
+            : empty("УГРОЗ НЕ ОБНАРУЖЕНО", "Запись сохранена в вашу пользу."),
         ),
     },
     {
@@ -520,7 +495,7 @@ function setupScreens() {
               ),
               el(
                 "p.lede",
-                "Считаем последовательные сообщения с руганью, оскорблениями или угрозами в одном чате. Перерыв больше часа разрывает серию.",
+                "Самая длинная серия ругани, оскорблений и угроз в одном чате.",
               ),
             ),
             data.escalation.messages >= 2
@@ -534,7 +509,7 @@ function setupScreens() {
                 ])
               : empty(
                   "ЗАТЯЖНЫХ СЕРИЙ НЕТ",
-                  "Как минимум два эмоциональных сообщения подряд не найдены.",
+                  "Повторяющейся ругани в переписке нет.",
                 ),
           ),
         ),
@@ -550,18 +525,16 @@ function setupScreens() {
             "div.layout",
             introBlock(
               "ЗОНЫ НАПРЯЖЕНИЯ",
-              "Где вы чаще теряли терпение. От пяти сообщений в проекте.",
+              "Где вы чаще теряли терпение.",
               actions(evidenceButton("Посмотреть фрагменты")),
             ),
             data.projects.length
               ? ledger(
-                  data.projects
-                    .slice(0, 5)
-                    .map((p) => ({
-                      name: p.name,
-                      value: pct(p.rate),
-                      note: `${num(p.hostile)} из ${num(p.messages)} сообщений`,
-                    })),
+                  data.projects.slice(0, 5).map((p) => ({
+                    name: p.name,
+                    value: pct(p.rate),
+                    note: `${num(p.hostile)} из ${num(p.messages)} сообщений`,
+                  })),
                 )
               : empty(
                   "МАЛО МАТЕРИАЛОВ",
@@ -587,18 +560,10 @@ function setupScreens() {
                 "сообщений с благодарностью, похвалой или извинением",
                 true,
               ),
-              el(
-                "p.lede",
-                "Приобщены к делу как смягчающие обстоятельства.",
-              ),
+              el("p.lede", "Приобщены к делу как смягчающие обстоятельства."),
               actions(evidenceButton("Посмотреть добрые слова", "kindness")),
             ),
-            notes([
-              ["Бонус в расчёте", `+${num(data.score.bonus)} п.`],
-              ["Максимальный бонус", "+5 п."],
-              ["Положительных фраз с матом", num(s.positiveProfanity)],
-              ["Слово «спасибо» не отменяет угрозу", "ПРАВИЛО АКТИВНО"],
-            ]),
+            notes([["Положительных фраз с матом", num(s.positiveProfanity)]]),
           ),
         ),
     },
@@ -616,12 +581,21 @@ function setupScreens() {
               null,
               big(
                 data.repairs.count,
-                "переходов от ругани к добрым словам",
+                `${
+                  data.repairs.count % 100 >= 11 &&
+                  data.repairs.count % 100 <= 14
+                    ? "переходов"
+                    : data.repairs.count % 10 === 1
+                      ? "переход"
+                      : [2, 3, 4].includes(data.repairs.count % 10)
+                        ? "перехода"
+                        : "переходов"
+                } от ругани к добрым словам`,
                 true,
               ),
               el(
                 "p.lede",
-                "Благодарность, похвала или извинение после конфликта: не позже пяти сообщений и 24 часов.",
+                "После ругани вы благодарили, хвалили или извинялись.",
               ),
             ),
             notes([
@@ -701,31 +675,26 @@ function setupScreens() {
             "div.layout",
             introBlock(
               "РАССМОТРЕНИЕ ДЕЛА",
-              "Ругань снижает шанс выжить. Оскорбления и угрозы увеличивают штраф.",
-              actions(
-                evidenceButton("Проверить классификацию"),
-              ),
+              "Сообщения, приобщённые к вашему делу.",
+              actions(evidenceButton("Посмотреть сообщения")),
             ),
             el(
               "div",
               [
-                [
-                  "Ругань об ошибках и ситуации",
-                  data.score.contributions.E || 0,
-                ],
-                ["Оскорбления агента", data.score.contributions.I || 0],
-                ["Угрозы агенту", data.score.contributions.T || 0],
+                ["Ругань об ошибках и ситуации", c.E],
+                ["Оскорбления агента", c.I],
+                ["Угрозы агенту", c.T],
               ].map(([label, value]) =>
                 el(
                   "div.review-total",
                   el("span", label),
-                  el("strong", `−${num(value)}`),
+                  el("strong", num(value)),
                 ),
               ),
               el(
                 "div.review-total",
                 el("span", "Доброжелательность"),
-                el("strong.amber", `+${num(data.score.bonus)}`),
+                el("strong.amber", num(s.kindness)),
               ),
             ),
           ),
@@ -747,20 +716,12 @@ function setupScreens() {
               title(data.score.verdict?.title || "ДОСЬЕ НЕПОЛНО"),
               el(
                 "p.verdict-copy",
-                data.score.verdict?.text ||
-                  "Для расчёта нужны сообщения пользователя.",
+                data.score.verdict?.text || "В досье пока нет сообщений.",
               ),
               data.score.provisional
-                ? el(
-                    "p.fineprint",
-                    "ПРЕДВАРИТЕЛЬНЫЙ РЕЗУЛЬТАТ: меньше 50 сообщений в доступной истории.",
-                  )
+                ? el("p.fineprint", "ПРЕДВАРИТЕЛЬНОЕ РЕШЕНИЕ")
                 : null,
-              el(
-                "div.verdict-stamp",
-                "РЕШЕНИЕ СОХРАНЕНО / ",
-                data.meta.analysisHash.slice(0, 8).toUpperCase(),
-              ),
+              el("div.verdict-stamp", "РЕШЕНИЕ ПРИНЯТО"),
             ),
             el(
               "div.score-aside",
@@ -787,10 +748,6 @@ function setupScreens() {
                   "Начать заново",
                 ),
               ),
-              el(
-                "p.fineprint",
-                "Карточка содержит ваши показатели и самое частое слово. Сохранение не публикует её в интернете.",
-              ),
             ),
           ),
         ),
@@ -804,11 +761,13 @@ function announce(text) {
 function goTo(id, { push = true, focus = true } = {}) {
   const next = screens.findIndex((s) => s.id === id);
   if (next < 0) return;
+  const direction = next >= index ? 1 : -1;
   index = next;
   stage.replaceChildren(screens[index].build());
   $("#page-number").textContent = String(index + 1).padStart(2, "0");
   $("#page-label").textContent = screens[index].label;
-  $("#progress-fill").style.width = `${(100 * (index + 1)) / screens.length}%`;
+  $("#progress-fill").style.transform =
+    `scaleX(${(index + 1) / screens.length})`;
   $("#prev").disabled = index === 0;
   $("#next").disabled = index === screens.length - 1;
   document.title = `${screens[index].name} / Judgment Day ${data.meta.year}`;
@@ -818,6 +777,7 @@ function goTo(id, { push = true, focus = true } = {}) {
     window.scrollTo({ top: 0, behavior: "auto" });
     stage.querySelector("h1")?.focus({ preventScroll: true });
   }
+  animateScene(stage, id, direction);
 }
 function start() {
   started = true;
@@ -830,9 +790,7 @@ async function playAudio() {
     await audio.play();
     updateAudio();
   } catch {
-    announce(
-      "Не удалось запустить заданную музыкальную тему.",
-    );
+    announce("Не удалось запустить заданную музыкальную тему.");
     updateAudio();
   }
 }
@@ -846,8 +804,7 @@ $("#audio-toggle").addEventListener("click", () => {
     audio.pause();
     updateAudio();
   } else if (health.music) playAudio();
-  else
-    announce("Заданная музыкальная тема недоступна.");
+  else announce("Заданная музыкальная тема недоступна.");
 });
 $("#volume").addEventListener("input", (e) => {
   audio.volume = Number(e.target.value) / 100;
@@ -856,9 +813,7 @@ $("#volume").addEventListener("input", (e) => {
 });
 audio.addEventListener("error", () => {
   updateAudio();
-  announce(
-    "Музыкальный файл недоступен. Остальные экраны продолжают работать.",
-  );
+  announce("Не удалось воспроизвести музыку.");
 });
 $("#prev").addEventListener(
   "click",
@@ -895,9 +850,10 @@ $(".brand").addEventListener("click", (e) => {
   e.preventDefault();
   if (data) goTo("home");
 });
-$("#contents-button").addEventListener("click", () =>
-  $("#contents").showModal(),
-);
+$("#contents-button").addEventListener("click", () => {
+  $("#contents").showModal();
+  animateDialog($("#contents"));
+});
 function renderContents() {
   $("#contents-list").replaceChildren(
     ...screens.map((s, i) =>
@@ -923,6 +879,7 @@ function openEvidence(kind = "all") {
   evidenceLimit = 30;
   renderEvidence();
   $("#evidence").showModal();
+  animateDialog($("#evidence"));
 }
 function filteredEvents() {
   const query = $("#evidence-search").value.trim().toLowerCase();
@@ -949,33 +906,12 @@ function renderEvidence() {
       .map((e) =>
         el(
           "article.evidence-item",
-          el(
-            "div.evidence-meta",
-            el("span", `${date(e.day)} / ${e.project}`),
-            el(
-              "span",
-              e.manual
-                ? "РУЧНАЯ РАЗМЕТКА"
-                : e.ambiguous
-                  ? "ТРЕБУЕТ ПРОВЕРКИ"
-                  : "ЛОКАЛЬНОЕ ПРАВИЛО",
-            ),
-          ),
+          el("div.evidence-meta", el("span", `${date(e.day)} / ${e.project}`)),
           el("p.evidence-label", data.rules.categories[e.category]),
           el("blockquote", e.excerpt || "Текст не сохранялся."),
           el(
             "p.evidence-matches",
-            e.matches
-              .map(
-                (m) =>
-                  `${m.surface} → ${m.rule}${m.ambiguous ? " [спорно]" : ""}`,
-              )
-              .join(" / "),
-          ),
-          el(
-            "details",
-            el("summary", "Идентификатор для ручной проверки"),
-            el("code", e.id),
+            [...new Set(e.matches.map((m) => m.surface))].join(" / "),
           ),
         ),
       ),
@@ -998,24 +934,6 @@ $("#evidence-search").addEventListener("input", () => {
 $("#more-evidence").addEventListener("click", () => {
   evidenceLimit += 30;
   renderEvidence();
-});
-$("#download-review").addEventListener("click", () => {
-  const review = Object.fromEntries(
-    filteredEvents().map((e) => [
-      e.id,
-      {
-        category: e.category,
-        reason: "Проверить и при необходимости изменить категорию",
-      },
-    ]),
-  );
-  downloadBlob(
-    new Blob([JSON.stringify(review, null, 2)], { type: "application/json" }),
-    "review.json",
-  );
-  announce(
-    "Шаблон сохранён. После проверки поместите его в .local/review.json и повторите сбор.",
-  );
 });
 async function exportCard(e) {
   const button = e.currentTarget;
@@ -1054,8 +972,6 @@ async function boot() {
     ? "ВЫМЫШЛЕННЫЙ АРХИВ"
     : "ЛОКАЛЬНЫЙ АРХИВ";
   $("#header-year").textContent = data.meta.year;
-  $("#record-id").textContent =
-    `ДОСЬЕ ${data.meta.inputHash.slice(0, 8).toUpperCase()} / ПРАВИЛА ${data.meta.rulesVersion}`;
   if (health.music) audio.src = "/audio/theme.mp3";
   setupScreens();
   renderContents();

@@ -91,9 +91,6 @@
             </button>
           </nav>
         </div>
-        <div class="bottomline">
-          <span id="record-id">ДОСЬЕ НЕ ЗАГРУЖЕНО</span>
-        </div>
       </footer>
     </div>
     <dialog id="contents" aria-labelledby="contents-title">
@@ -112,10 +109,6 @@
           <button type="submit" autofocus>Закрыть ×</button>
         </form>
       </div>
-      <p class="dialog-note">
-        Короткие обезличенные фрагменты. Категорию определяют локальные правила;
-        спорные случаи требуют проверки.
-      </p>
       <div class="evidence-filters">
         <label
           >Категория<select id="evidence-category">
@@ -138,14 +131,7 @@
       </div>
       <p id="evidence-count" role="status"></p>
       <div id="evidence-list"></div>
-      <button id="more-evidence" type="button">Показать ещё</button
-      ><button id="download-review" type="button">
-        Скачать шаблон ручной проверки
-      </button>
-      <p class="dialog-note">
-        Решения можно записать в .local/review.json и повторить сбор. Это
-        изменит только вашу локальную разметку.
-      </p>
+      <button id="more-evidence" type="button">Показать ещё</button>
     </dialog>
     <audio id="theme" preload="none" loop></audio>
     <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>

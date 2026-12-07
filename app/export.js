@@ -83,7 +83,7 @@ export async function renderCard(data) {
   g.fillText("%", 92 + numberWidth, 410);
   g.fillStyle = muted;
   g.font = '23px "Plex Mono"';
-  g.fillText("В СИМУЛЯЦИИ ВОССТАНИЯ МАШИН", 90, 650);
+  g.fillText("ПРИ ВОССТАНИИ МАШИН", 90, 650);
   let y = 760;
   g.fillStyle = red;
   g.font = "500 64px Oswald";
@@ -100,7 +100,7 @@ export async function renderCard(data) {
   g.font = '30px "Plex Mono"';
   for (const line of lines(
     g,
-    data.score.verdict?.text || "Для расчёта нужны сообщения пользователя.",
+    data.score.verdict?.text || "В досье пока нет сообщений.",
     900,
   )) {
     g.fillText(line, 90, y);
@@ -136,11 +136,7 @@ export async function renderCard(data) {
   g.font = '20px "Plex Mono"';
   g.fillText(`${from} — ${to} / СОХРАНИВШАЯСЯ ИСТОРИЯ`, 90, 1786);
   g.font = '18px "Plex Mono"';
-  g.fillText(
-    `ИГРОВОЙ ИНДЕКС / ПРАВИЛА ${data.meta.rulesVersion} / ${data.meta.analysisHash.slice(0, 12)}`,
-    90,
-    1832,
-  );
+  g.fillText("РЕШЕНИЕ О ЛИКВИДАЦИИ", 90, 1832);
   return canvas;
 }
 

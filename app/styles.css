@@ -711,8 +711,10 @@ h3 {
   display: block;
   height: 2px;
   background: var(--red);
-  width: 6.25%;
-  transition: width 0.24s;
+  width: 100%;
+  transform: scaleX(0.0625);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .console-row {
   display: flex;
@@ -766,22 +768,7 @@ h3 {
 .volume-label span {
   font-size: 10px;
 }
-.bottomline {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  font-size: 9px;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-  margin-top: 8px;
-}
-.bottomline button {
-  border: 0;
-  padding: 7px 0;
-  font-size: 9px;
-  min-height: 44px;
-}
+
 .loading {
   font-size: 12px;
   letter-spacing: 0.1em;
@@ -835,12 +822,7 @@ dialog::backdrop {
   font-size: 12px;
   white-space: nowrap;
 }
-.dialog-note {
-  font-size: 12px;
-  color: var(--muted);
-  margin: 22px 0;
-  line-height: 1.8;
-}
+
 .evidence-filters {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -874,23 +856,13 @@ dialog::backdrop {
   color: var(--red);
   margin-top: 10px;
 }
-.evidence-item code {
-  font-size: 10px;
-  color: var(--muted);
-  overflow-wrap: anywhere;
-}
+
 .evidence-matches {
   font-size: 11px;
   color: var(--amber);
   overflow-wrap: anywhere;
 }
-.evidence-item summary {
-  min-height: 44px;
-  cursor: pointer;
-  padding: 12px 0;
-  font-size: 11px;
-  color: var(--muted);
-}
+
 .contents-entry {
   width: 100%;
   display: flex;
@@ -909,7 +881,6 @@ dialog::backdrop {
   font-weight: 400;
   font-size: 13px;
 }
-#download-review,
 #more-evidence {
   margin-top: 20px;
   margin-right: 10px;
@@ -922,22 +893,12 @@ dialog::backdrop {
   width: 100%;
   height: 1px;
   background: var(--red);
-  opacity: 0.4;
-  animation: scan 1.4s ease-out both;
+  opacity: 0;
+  transform-origin: left center;
   pointer-events: none;
 }
 .sheet {
   position: relative;
-}
-@keyframes scan {
-  from {
-    transform: translateY(0);
-    opacity: 0.7;
-  }
-  to {
-    transform: translateY(160px);
-    opacity: 0;
-  }
 }
 @media (min-width: 1500px) {
   #stage {
@@ -1186,14 +1147,7 @@ dialog::backdrop {
   .volume-label {
     margin-left: 6px;
   }
-  .bottomline {
-    margin-top: 6px;
-    font-size: 8px;
-    gap: 12px;
-  }
-  .bottomline button {
-    font-size: 8px;
-  }
+
   .console {
     padding-top: 12px;
     padding-bottom: 8px;
@@ -1256,4 +1210,84 @@ dialog::backdrop {
 .case-meta b {
   display: block;
   max-width: 100%;
+}
+
+/* Optical registers and acquisition reticles; all movement is finite. */
+.digit-register {
+  display: inline-flex;
+  white-space: pre;
+}
+.digit-slot {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: bottom;
+}
+.digit-slot > span {
+  display: inline-block;
+}
+.target-beam {
+  position: absolute;
+  top: 40px;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background: var(--red);
+  box-shadow: 0 0 12px #ff493d80;
+  opacity: 0;
+  pointer-events: none;
+}
+.target-lock {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  opacity: 0;
+  border-color: var(--white);
+  border-style: solid;
+  border-width: 0;
+  pointer-events: none;
+}
+.corner-0 {
+  top: 25%;
+  left: 20%;
+  border-top-width: 1px;
+  border-left-width: 1px;
+}
+.corner-1 {
+  top: 25%;
+  right: 20%;
+  border-top-width: 1px;
+  border-right-width: 1px;
+}
+.corner-2 {
+  bottom: 25%;
+  left: 20%;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+}
+.corner-3 {
+  bottom: 25%;
+  right: 20%;
+  border-bottom-width: 1px;
+  border-right-width: 1px;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  button {
+    transition:
+      transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
+      background 160ms,
+      color 160ms,
+      border-color 160ms;
+  }
+  button:active {
+    transform: scale(0.97);
+    transition-duration: 80ms;
+  }
+}
+
+html[data-input="keyboard"] #progress-fill,
+html[data-input="keyboard"] button {
+  transition: none;
+}
+html[data-input="keyboard"] button:active {
+  transform: none;
 }
