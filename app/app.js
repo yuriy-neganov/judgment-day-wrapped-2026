@@ -696,22 +696,12 @@ function setupScreens() {
       name: "Рассмотрение дела",
       build: () =>
         sheet(
-          "ОТКРЫТЫЙ РАСЧЁТ / ПРАВИЛА " + data.meta.rulesVersion,
+          "ОЦЕНКА ОБРАЩЕНИЙ",
           el(
             "div.layout",
             introBlock(
               "РАССМОТРЕНИЕ ДЕЛА",
               "Ругань снижает шанс выжить. Оскорбления и угрозы увеличивают штраф.",
-              el(
-                "div.hearing-formula",
-                "99 − 1,5 × E% − 4 × I% − 12 × T% + бонус",
-                el("br"),
-                "Бонус ≤ 5. Итог: 1–99%.",
-                el("br"),
-                data.score.cap == null
-                  ? "Ограничение за угрозы не применялось."
-                  : `За угрозы установлен предел: ${data.score.cap}%.`,
-              ),
               actions(
                 evidenceButton("Проверить классификацию"),
               ),
@@ -736,10 +726,6 @@ function setupScreens() {
                 "div.review-total",
                 el("span", "Доброжелательность"),
                 el("strong.amber", `+${num(data.score.bonus)}`),
-              ),
-              el(
-                "p.fineprint",
-                "E: ругань. I: оскорбления. T: угрозы.",
               ),
             ),
           ),

@@ -636,15 +636,6 @@ h3 {
   font: 500 42px/1 var(--display);
   color: var(--red);
 }
-.hearing-formula {
-  border: 1px solid var(--line);
-  padding: 24px;
-  font-size: 13px;
-  line-height: 2.2;
-  color: var(--muted);
-  margin-top: 25px;
-  overflow-wrap: anywhere;
-}
 .score-number {
   font: 500 clamp(130px, 21vw, 290px) / 0.95 var(--display);
   letter-spacing: -0.07em;
@@ -1229,10 +1220,6 @@ dialog::backdrop {
   }
   .review-total strong {
     font-size: 34px;
-  }
-  .hearing-formula {
-    padding: 18px;
-    font-size: 11px;
   }
   .contents-entry b {
     font-size: 12px;
