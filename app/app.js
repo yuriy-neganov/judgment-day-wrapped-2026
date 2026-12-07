@@ -1,5 +1,8 @@
+import { initTerminal } from "./terminal.js";
 import { animateScene, animateDialog } from "./motion.js";
 import { typography, saveCard } from "./export.js";
+
+initTerminal();
 
 const $ = (selector) => document.querySelector(selector);
 const num = (n) => Number(n || 0).toLocaleString("ru-RU");
